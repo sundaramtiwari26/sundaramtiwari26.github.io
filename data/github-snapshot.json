@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:40:36.105927+00:00",
+  "generated_at": "2026-12-24T18:10:58.141634+00:00",
   "user": {
     "login": "sundaramtiwari26",
     "id": 204660210,
@@ -28,7 +28,7 @@
     "hireable": null,
     "bio": "Exploring the universe of computer science ",
     "twitter_username": null,
-    "public_repos": 10,
+    "public_repos": 11,
     "public_gists": 0,
     "followers": 0,
     "following": 2,
@@ -36,6 +36,122 @@
     "updated_at": "2026-12-24T11:21:24Z"
   },
   "repos": [
+    {
+      "id": 1510263493,
+      "node_id": "R_kgDOWgTKxQ",
+      "name": "jarvis-ai",
+      "full_name": "sundaramtiwari26/jarvis-ai",
+      "private": false,
+      "owner": {
+        "login": "sundaramtiwari26",
+        "id": 204660210,
+        "node_id": "U_kgDODDLd8g",
+        "avatar_url": "https://avatars.githubusercontent.com/u/204660210?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/sundaramtiwari26",
+        "html_url": "https://github.com/sundaramtiwari26",
+        "followers_url": "https://api.github.com/users/sundaramtiwari26/followers",
+        "following_url": "https://api.github.com/users/sundaramtiwari26/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sundaramtiwari26/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/sundaramtiwari26/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sundaramtiwari26/subscriptions",
+        "organizations_url": "https://api.github.com/users/sundaramtiwari26/orgs",
+        "repos_url": "https://api.github.com/users/sundaramtiwari26/repos",
+        "events_url": "https://api.github.com/users/sundaramtiwari26/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/sundaramtiwari26/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "html_url": "https://github.com/sundaramtiwari26/jarvis-ai",
+      "description": "JARVIS AI \u2014 Personal Voice-Controlled Android Assistant (Kotlin + Jetpack Compose)",
+      "fork": false,
+      "url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai",
+      "forks_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/forks",
+      "keys_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/keys{/key_id}",
+      "collaborators_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/teams",
+      "hooks_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/hooks",
+      "issue_events_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/events",
+      "assignees_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/tags",
+      "blobs_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/languages",
+      "stargazers_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/stargazers",
+      "contributors_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/contributors",
+      "subscribers_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/subscribers",
+      "subscription_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/subscription",
+      "commits_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/issues/comments{/number}",
+      "contents_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/contents/{+path}",
+      "compare_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/compare/{base}...{head}",
+      "merges_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/merges",
+      "archive_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/{archive_format}{/ref}",
+      "downloads_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/downloads",
+      "issues_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/milestones{/number}",
+      "notifications_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/notifications{?since,all,participating}",
+      "labels_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/labels{/name}",
+      "releases_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/releases{/id}",
+      "deployments_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/deployments",
+      "created_at": "2026-12-24T14:59:36Z",
+      "updated_at": "2026-12-24T15:00:21Z",
+      "pushed_at": "2026-12-24T15:43:49Z",
+      "git_url": "git://github.com/sundaramtiwari26/jarvis-ai.git",
+      "ssh_url": "git@github.com:sundaramtiwari26/jarvis-ai.git",
+      "clone_url": "https://github.com/sundaramtiwari26/jarvis-ai.git",
+      "svn_url": "https://github.com/sundaramtiwari26/jarvis-ai",
+      "homepage": null,
+      "size": 108,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "language": "Kotlin",
+      "has_issues": true,
+      "has_projects": true,
+      "has_downloads": false,
+      "has_wiki": true,
+      "has_pages": false,
+      "has_discussions": false,
+      "forks_count": 0,
+      "mirror_url": null,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 0,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "allow_forking": true,
+      "is_template": false,
+      "web_commit_signoff_required": false,
+      "has_pull_requests": true,
+      "pull_request_creation_policy": "all",
+      "topics": [],
+      "visibility": "public",
+      "forks": 0,
+      "open_issues": 0,
+      "watchers": 0,
+      "default_branch": "main",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "push": false,
+        "triage": false,
+        "pull": false
+      }
+    },
     {
       "id": 1510038179,
       "node_id": "R_kgDOWgFaow",
@@ -105,13 +221,13 @@
       "deployments_url": "https://api.github.com/repos/sundaramtiwari26/sundaramtiwari26.github.io/deployments",
       "created_at": "2026-12-24T11:39:30Z",
       "updated_at": "2026-12-24T11:40:15Z",
-      "pushed_at": "2026-12-24T11:40:11Z",
+      "pushed_at": "2026-12-24T11:40:37Z",
       "git_url": "git://github.com/sundaramtiwari26/sundaramtiwari26.github.io.git",
       "ssh_url": "git@github.com:sundaramtiwari26/sundaramtiwari26.github.io.git",
       "clone_url": "https://github.com/sundaramtiwari26/sundaramtiwari26.github.io.git",
       "svn_url": "https://github.com/sundaramtiwari26/sundaramtiwari26.github.io",
       "homepage": null,
-      "size": 0,
+      "size": 38,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "JavaScript",
@@ -1144,6 +1260,9 @@
     }
   ],
   "languages_by_repo": {
+    "jarvis-ai": {
+      "Kotlin": 180509
+    },
     "sundaramtiwari26.github.io": {
       "JavaScript": 38414,
       "CSS": 30941,
@@ -1173,6 +1292,118 @@
     "CPP-LEARNING": {}
   },
   "dossiers_by_repo": {
+    "jarvis-ai": {
+      "files": [
+        {
+          "name": ".github",
+          "type": "dir",
+          "size": 0,
+          "html_url": "https://github.com/sundaramtiwari26/jarvis-ai/tree/main/.github"
+        },
+        {
+          "name": ".gitignore",
+          "type": "file",
+          "size": 425,
+          "html_url": "https://github.com/sundaramtiwari26/jarvis-ai/blob/main/.gitignore"
+        },
+        {
+          "name": "LICENSE",
+          "type": "file",
+          "size": 1079,
+          "html_url": "https://github.com/sundaramtiwari26/jarvis-ai/blob/main/LICENSE"
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "size": 3475,
+          "html_url": "https://github.com/sundaramtiwari26/jarvis-ai/blob/main/README.md"
+        },
+        {
+          "name": "app",
+          "type": "dir",
+          "size": 0,
+          "html_url": "https://github.com/sundaramtiwari26/jarvis-ai/tree/main/app"
+        },
+        {
+          "name": "build.gradle.kts",
+          "type": "file",
+          "size": 269,
+          "html_url": "https://github.com/sundaramtiwari26/jarvis-ai/blob/main/build.gradle.kts"
+        },
+        {
+          "name": "core",
+          "type": "dir",
+          "size": 0,
+          "html_url": "https://github.com/sundaramtiwari26/jarvis-ai/tree/main/core"
+        },
+        {
+          "name": "docs",
+          "type": "dir",
+          "size": 0,
+          "html_url": "https://github.com/sundaramtiwari26/jarvis-ai/tree/main/docs"
+        },
+        {
+          "name": "feature",
+          "type": "dir",
+          "size": 0,
+          "html_url": "https://github.com/sundaramtiwari26/jarvis-ai/tree/main/feature"
+        },
+        {
+          "name": "gradle.properties",
+          "type": "file",
+          "size": 136,
+          "html_url": "https://github.com/sundaramtiwari26/jarvis-ai/blob/main/gradle.properties"
+        },
+        {
+          "name": "gradle",
+          "type": "dir",
+          "size": 0,
+          "html_url": "https://github.com/sundaramtiwari26/jarvis-ai/tree/main/gradle"
+        },
+        {
+          "name": "gradlew",
+          "type": "file",
+          "size": 8706,
+          "html_url": "https://github.com/sundaramtiwari26/jarvis-ai/blob/main/gradlew"
+        },
+        {
+          "name": "gradlew.bat",
+          "type": "file",
+          "size": 2918,
+          "html_url": "https://github.com/sundaramtiwari26/jarvis-ai/blob/main/gradlew.bat"
+        },
+        {
+          "name": "settings.gradle.kts",
+          "type": "file",
+          "size": 635,
+          "html_url": "https://github.com/sundaramtiwari26/jarvis-ai/blob/main/settings.gradle.kts"
+        }
+      ],
+      "commits": [
+        {
+          "sha": "77a287e",
+          "message": "Phase 2: SpeechRecognizer, TextToSpeech, EN/HI/Hinglish voice loop, and foreground wake-word service",
+          "date": "2026-12-24T15:43:46Z",
+          "url": "https://github.com/sundaramtiwari26/jarvis-ai/commit/77a287e6f88ecb55c13f5b785d4c52915b64ae16"
+        },
+        {
+          "sha": "8343fe3",
+          "message": "ci: add Android CI workflow for unit tests and APK artifacts",
+          "date": "2026-12-24T15:01:03Z",
+          "url": "https://github.com/sundaramtiwari26/jarvis-ai/commit/8343fe30b8afcf237baf4f4d526326f6bc31b875"
+        },
+        {
+          "sha": "01bbb3b",
+          "message": "Phase 1: Project setup, modular architecture, futuristic HUD, onboarding, and permission dashboard",
+          "date": "2026-12-24T15:00:14Z",
+          "url": "https://github.com/sundaramtiwari26/jarvis-ai/commit/01bbb3b0d90d8f9bcb9dcdcb99c924d27b2c8f10"
+        }
+      ],
+      "readme": "# JARVIS AI \u2014 Personal Android Voice Assistant\n\n> **Your Personal AI Assistant** \u2014 Open-source, privacy-first, modular Kotlin + Jetpack Compose Android assistant inspired by JARVIS.\n\n## Project Status: Phase 2 Complete\n\nJARVIS AI is developed incrementally across 10 engineering phases. Every phase produces a real, compilable, testable Android application without fake placeholders.\n\n| Phase | Scope | Status |\n|---|---|---|\n| **Phase 1** | Multi-module architecture, futuristic HUD, Arc Reactor visualizer, Onboarding & Permission Wizard, DataStore preferences, Settings & Permission Dashboard | **Implemented** |\n| **Phase 2** | Android `SpeechRecognizer` & `TextToSpeech` voice loop (EN/HI/Hinglish), live RMS visualizer, TTS interruption, voice picker, foreground wake-word service | **Implemented** |\n| Phase 3 | Modular AI Brain (Gemini / OpenAI / Compatible APIs) & validated Action Registry | Planned |\n| Phase 4 | Contacts lookup & confirmation-gated calling | Planned |\n| Phase 5 | Google & YouTube search intents + browser integration | Planned |\n| Phase 6 | Installed app launcher & system settings actions | Planned |\n| Phase 7 | Reminders, notes, alarms & user-authorized file access | Planned |\n| Phase 8 | Personal Learning Mode & Creator/Experiment Mode | Planned |\n| Phase 9 | Room Database long-term memory + activity log + export/delete | Planned |\n| Phase 10 | Security audit, hardening & v1.0 GitHub release | Planned |\n\n## Architecture & Tech Stack\n\n- **Language:** Kotlin 2.0\n- **UI:** Jetpack Compose + Material 3 (Custom Arc Reactor `Canvas` visualizer, dark navy & cyan HUD)\n- **Architecture:** Clean Modular MVVM (`:app`, `:core:model`, `:core:designsystem`, `:core:data`)\n- **State & Persistence:** Kotlin Coroutines, `StateFlow`, Jetpack DataStore Preferences\n- **Target / Min SDK:** `compileSdk 35`, `targetSdk 35`, `minSdk 26`\n\nSee [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for module boundaries and future feature module plans.\n\n## Build & Installation Instructions\n\n### Prerequisites\n- Android Studio Ladybug / Meerkat (or CLI with JDK 17+ and Android SDK Platform 35)\n- Connected Android phone (API 26+) or Android Emulator\n\n### Build Debug APK\n```bash\n./gradlew assembleDebug\n```\nThe debug APK is generated at:\n`app/build/outputs/apk/debug/app-debug.apk`\n\n### Install on Connected Phone (via ADB)\n```bash\nadb install -r app/build/outputs/apk/debug/app-debug.apk\n```\n\n### Run Unit Tests\n```bash\n./gradlew testDebugUnitTest\n```\n\n### Signed Release APK\n1. Generate a release keystore locally (never commit `.jks` or `.keystore` files to Git).\n2. Configure `signingConfigs.release` in `app/build.gradle.kts` via untracked `keystore.properties` (already in `.gitignore`).\n3. Run:\n```bash\n./gradlew assembleRelease\n```\n\n## Permissions & Privacy\n\nJARVIS AI never silently requests permissions, never runs hidden background recording, and never hardcodes API keys.\nSee [docs/PERMISSIONS.md](docs/PERMISSIONS.md) for the complete permission audit table.\n\n## API Configuration (Upcoming Phase 3)\n\nNo API keys are required or embedded in Phase 1. Phase 3 will store user-configured API keys securely on-device using Android Keystore encryption, outside version control.\n\n## Troubleshooting\n\nSee [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md).\n\n## Screenshots\n\n_Phase 1 screenshots from emulator/device (Onboarding Wizard, Main JARVIS HUD, Permission Dashboard) will be added here._\n\n## License\n\nLicensed under the [MIT License](LICENSE).\n",
+      "languages": {
+        "Kotlin": 180509
+      }
+    },
     "sundaramtiwari26.github.io": {
       "files": [
         {
@@ -1213,6 +1444,12 @@
         }
       ],
       "commits": [
+        {
+          "sha": "fe71085",
+          "message": "chore: sync live GitHub snapshot [skip ci]",
+          "date": "2026-12-24T11:40:36Z",
+          "url": "https://github.com/sundaramtiwari26/sundaramtiwari26.github.io/commit/fe710853544a084244c1e5c9f002692a4720c996"
+        },
         {
           "sha": "d66eddb",
           "message": "feat: solid-color cinematic GPU-optimized live GitHub portfolio",
