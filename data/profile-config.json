@@ -1,0 +1,87 @@
+{
+  "username": "sundaramtiwari26",
+  "displayName": "Sundaram Tiwari",
+  "roleHeadline": "CS Explorer · Data Science & Systems Builder",
+  "tagline": "Building disciplined software from C memory foundations to Python data pipelines and interactive web experiences.",
+  "locationDisplay": "Varanasi & Bhadohi, Uttar Pradesh, India",
+  "education": [
+    {
+      "degree": "Bachelor of Computer Applications (BCA)",
+      "status": "In Progress",
+      "focus": "Programming (C/C++, Python), Data Structures, Computer Networks, Digital Electronics & Data Analysis",
+      "exams": "Preparing for NIMCET & CUET PG"
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Daily Coding & Learning-in-Public",
+      "detail": "Consistent daily problem solving, roadmaps, and public progress logs across GitHub & LinkedIn.",
+      "year": "2025–2026"
+    },
+    {
+      "title": "College Coding Hackathons",
+      "detail": "Active participant in competitive coding and rapid prototyping hackathons.",
+      "year": "2025"
+    },
+    {
+      "title": "Microsoft Word Certification",
+      "detail": "Completed certified proficiency course via Udemy.",
+      "year": "2025"
+    }
+  ],
+  "coreSkills": [
+    {
+      "category": "Systems & Core",
+      "items": ["C", "C++", "Data Structures", "Pointers & Memory", "Digital Electronics"]
+    },
+    {
+      "category": "Python & Data",
+      "items": ["Python 3", "Jupyter Notebook", "NumPy & Pandas", "Streamlit", "File Handling & CRUD"]
+    },
+    {
+      "category": "Web & Craft",
+      "items": ["HTML5", "Vanilla CSS", "JavaScript (ES6+)", "Git & GitHub", "GPU-Composited UI"]
+    },
+    {
+      "category": "Exploring Next",
+      "items": ["Docker", "Kubernetes", "Computer Networks", "VLSI Concepts", "Game Development"]
+    }
+  ],
+  "spotlightOverrides": {
+    "File_handling_project": {
+      "label": "FEATURE 01",
+      "title": "Anime-Themed File Manager",
+      "summary": "Interactive CRUD file-handling web application built with Python & Streamlit, pairing Pathlib/OS operations with a custom dark UI.",
+      "highlights": ["Create, Read, Update & Delete files via browser", "Custom styled Streamlit interface", "Pathlib & OS filesystem engine"],
+      "accent": "#E63926"
+    },
+    "MY-FIRST-PROGRAMMING-LANGUAGE": {
+      "label": "FEATURE 02",
+      "title": "C Systems & Mini-Games Lab",
+      "summary": "Comprehensive C programming foundation featuring pointers, recursion, arrays, plus working CLI executables including Digital Clock, Calculator & Number Guessing Game.",
+      "highlights": ["Digital Clock & Simple Calculator in C", "Pointers, Recursion & Storage Classes", "14+ structured C modules"],
+      "accent": "#D99B26"
+    },
+    "PYTHON-LEARNING": {
+      "label": "FEATURE 03",
+      "title": "Python & Jupyter Data Lab",
+      "summary": "Interactive Jupyter Notebooks and Python scripts covering data analysis, structured assignments, and progressive problem solving.",
+      "highlights": ["35KB+ interactive Jupyter notebooks", "Hands-on data analysis assignments", "Modular Python scripts"],
+      "accent": "#2E7D5B"
+    },
+    "PT-RPU-Academy": {
+      "label": "FEATURE 04",
+      "title": "PT RPU Academy",
+      "summary": "Digital presence for PT RPU Academy (Bhabhaura, Bhadohi) — English medium institution serving Nursery to Class 12 since 2005.",
+      "highlights": ["Community & education initiative", "Bhadohi, Uttar Pradesh", "Direct institutional showcase"],
+      "accent": "#2B59C3"
+    }
+  },
+  "contact": {
+    "email": "sundaramtiwari9795@gmail.com",
+    "phone": "+91-8172876700",
+    "github": "https://github.com/sundaramtiwari26",
+    "linkedin": "https://www.linkedin.com/in/sundaramtiwari2615",
+    "twitter": "https://x.com/SundaramTi"
+  }
+}

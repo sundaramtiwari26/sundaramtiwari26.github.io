@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="full">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sundaram Tiwari — Cinematic Developer Portfolio</title>
+  <meta
+    name="description"
+    content="Cinematic, GPU-optimized, live-syncing developer portfolio of Sundaram Tiwari (@sundaramtiwari26) — BCA student, Python & Data Science learner, C/C++ & Web builder from Varanasi, India."
+  />
+  <meta name="theme-color" content="#0C0C0E" />
+  <meta property="og:title" content="Sundaram Tiwari — Developer Portfolio" />
+  <meta
+    property="og:description"
+    content="Live-synced GitHub projects, technical arsenal, and software journey of Sundaram Tiwari."
+  />
+  <meta property="og:type" content="website" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230C0C0E'/%3E%3Crect x='7' y='7' width='18' height='18' fill='%23E63926'/%3E%3C/svg%3E"
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top GPU-composited scroll progress rail -->
+  <div class="cinema-progress-track" aria-hidden="true">
+    <div id="scroll-progress-bar" class="cinema-progress-bar"></div>
+  </div>
+
+  <!-- Brief GPU-composited opening title sequence -->
+  <div id="cinema-curtain" class="cinema-curtain" role="presentation">
+    <div class="curtain-inner">
+      <div class="curtain-meta font-mono">REEL 2026 // VARANASI, INDIA</div>
+      <div class="curtain-title">SUNDARAM TIWARI</div>
+      <div class="curtain-bar"></div>
+      <button id="skip-intro-btn" class="curtain-skip font-mono" type="button">
+        SKIP TITLE SEQUENCE [ESC]
+      </button>
+    </div>
+  </div>
+
+  <!-- Sticky Solid Cinema Header -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#act-hero" class="brand-mark" id="brand-home-link" aria-label="Sundaram Tiwari Home">
+        <span class="brand-square" aria-hidden="true"></span>
+        <span class="brand-text">SUNDARAM<span class="brand-dim">.26</span></span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Portfolio sections">
+        <a href="#act-protagonist" class="nav-link">01 Identity</a>
+        <a href="#act-arsenal" class="nav-link">02 Arsenal</a>
+        <a href="#act-productions" class="nav-link">03 Productions</a>
+        <a href="#act-transmission" class="nav-link">04 Transmission</a>
+        <a href="#act-credits" class="nav-link">05 Credits</a>
+      </nav>
+
+      <div class="header-controls">
+        <button
+          id="sync-now-btn"
+          class="ctrl-btn ctrl-sync"
+          type="button"
+          title="Fetch latest updates directly from GitHub API"
+        >
+          <span class="status-square" id="sync-indicator" aria-hidden="true"></span>
+          <span id="sync-btn-label" class="font-mono">SYNC LIVE</span>
+        </button>
+
+        <button
+          id="motion-toggle-btn"
+          class="ctrl-btn ctrl-motion font-mono"
+          type="button"
+          aria-pressed="false"
+          title="Toggle between Full GPU Motion and Reduced Motion"
+        >
+          GPU: 60FPS
+        </button>
+
+        <button
+          id="mobile-menu-btn"
+          class="ctrl-btn ctrl-menu font-mono"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          MENU
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer" hidden>
+      <a href="#act-protagonist" class="mobile-nav-link">01 // Identity &amp; Story</a>
+      <a href="#act-arsenal" class="mobile-nav-link">02 // Technical Arsenal</a>
+      <a href="#act-productions" class="mobile-nav-link">03 // Productions &amp; Repos</a>
+      <a href="#act-transmission" class="mobile-nav-link">04 // Live Transmission Log</a>
+      <a href="#act-credits" class="mobile-nav-link">05 // End Credits &amp; Contact</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ACT 00: HERO / OPENING FRAME -->
+    <section id="act-hero" class="act-hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="chapter-kicker font-mono">
+            <span>ACT 00</span>
+            <span class="kicker-sep">/</span>
+            <span id="hero-location">VARANASI, INDIA</span>
+            <span class="kicker-sep">/</span>
+            <span id="hero-sync-badge">LIVE GITHUB SYNC</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span id="hero-name" class="hero-name-solid">Sundaram Tiwari</span>
+            <span class="hero-serif-line">
+              Exploring the <em>universe</em> of computer science.
+            </span>
+          </h1>
+
+          <p id="hero-bio" class="hero-lead">
+            BCA student &amp; software builder crafting foundations in C/C++, Python, data analysis, and GPU-smooth web interfaces.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#act-productions" class="btn btn-primary" id="hero-cta-projects">
+              Explore Productions
+            </a>
+            <a
+              id="hero-github-link"
+              href="https://github.com/sundaramtiwari26"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              @sundaramtiwari26 on GitHub
+            </a>
+            <a href="#act-credits" class="btn btn-ghost">
+              Contact &amp; Credits
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-frame" aria-label="Developer Frame">
+          <div class="frame-matte">
+            <div class="frame-header font-mono">
+              <span>FRAME // 2.39:1</span>
+              <span id="hero-handle">@sundaramtiwari26</span>
+            </div>
+            <div class="avatar-stage">
+              <img
+                id="hero-avatar"
+                src="https://avatars.githubusercontent.com/u/204660210?v=4"
+                alt="Sundaram Tiwari GitHub Avatar"
+                width="320"
+                height="320"
+                loading="eager"
+                decoding="async"
+              />
+            </div>
+            <div class="frame-footer font-mono">
+              <div>
+                <span class="meta-label">ROLE</span>
+                <span id="hero-role" class="meta-value">CS Explorer · BCA</span>
+              </div>
+              <div>
+                <span class="meta-label">LAST SYNC</span>
+                <span id="hero-last-updated" class="meta-value">READY</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- 4-Block Solid Telemetry Strip -->
+      <div class="container">
+        <dl class="telemetry-strip" aria-label="Live GitHub Statistics">
+          <div class="telemetry-cell">
+            <dt class="font-mono">PUBLIC REPOSITORIES</dt>
+            <dd id="stat-repos" class="telemetry-num">09</dd>
+          </div>
+          <div class="telemetry-cell">
+            <dt class="font-mono">PRIMARY LANGUAGES</dt>
+            <dd id="stat-languages" class="telemetry-num">05</dd>
+          </div>
+          <div class="telemetry-cell">
+            <dt class="font-mono">FOLLOWERS / FOLLOWING</dt>
+            <dd id="stat-network" class="telemetry-num">0 / 2</dd>
+          </div>
+          <div class="telemetry-cell">
+            <dt class="font-mono">GITHUB SINCE</dt>
+            <dd id="stat-since" class="telemetry-num">2025</dd>
+          </div>
+        </dl>
+      </div>
+
+      <!-- GPU-Composited Cinema Reel Ticker -->
+      <div class="cinema-ticker" id="cinema-ticker" aria-hidden="true">
+        <div class="ticker-track" id="ticker-track">
+          <span>C PROGRAMMING</span>
+          <span class="ticker-dot">■</span>
+          <span>PYTHON &amp; DATA SCIENCE</span>
+          <span class="ticker-dot">■</span>
+          <span>STREAMLIT APPS</span>
+          <span class="ticker-dot">■</span>
+          <span>JUPYTER LABS</span>
+          <span class="ticker-dot">■</span>
+          <span>COMPUTER NETWORKS</span>
+          <span class="ticker-dot">■</span>
+          <span>DIGITAL ELECTRONICS</span>
+          <span class="ticker-dot">■</span>
+          <span>SOLID UI ARCHITECTURE</span>
+          <span class="ticker-dot">■</span>
+          <span>C PROGRAMMING</span>
+          <span class="ticker-dot">■</span>
+          <span>PYTHON &amp; DATA SCIENCE</span>
+          <span class="ticker-dot">■</span>
+          <span>STREAMLIT APPS</span>
+          <span class="ticker-dot">■</span>
+          <span>JUPYTER LABS</span>
+          <span class="ticker-dot">■</span>
+          <span>COMPUTER NETWORKS</span>
+          <span class="ticker-dot">■</span>
+          <span>DIGITAL ELECTRONICS</span>
+          <span class="ticker-dot">■</span>
+          <span>SOLID UI ARCHITECTURE</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT 01: THE PROTAGONIST (High-Contrast Solid Alabaster Chapter) -->
+    <section id="act-protagonist" class="act-band act-paper">
+      <div class="container">
+        <header class="section-head reveal-item">
+          <div class="section-index font-mono">ACT 01 // THE PROTAGONIST</div>
+          <h2 class="section-title">Discipline, curiosity, and <em>daily craft</em>.</h2>
+        </header>
+
+        <div class="protagonist-layout">
+          <article class="story-column reveal-item">
+            <h3 class="subhead">Director's Statement</h3>
+            <p class="story-lead">
+              I am Sundaram Tiwari, a Bachelor of Computer Applications (BCA) student from Bhadohi / Varanasi, Uttar Pradesh, driven by a deep curiosity for how software and hardware work from the ground up.
+            </p>
+            <p class="story-body">
+              My path started with C programming—pointers, recursion, storage classes, and terminal games—before expanding into Python, Jupyter data analysis, Streamlit web applications, and clean web engineering. Alongside core coding, I explore digital electronics, computer networks, Docker, Kubernetes, and game development while preparing for NIMCET and CUET PG.
+            </p>
+
+            <!-- Live Profile README Injection (if sundaramtiwari26/sundaramtiwari26 exists) -->
+            <div id="profile-readme-block" class="profile-readme-box" hidden>
+              <div class="readme-kicker font-mono">SYNCED FROM @sundaramtiwari26 PROFILE README</div>
+              <div id="profile-readme-content" class="readme-excerpt"></div>
+            </div>
+          </article>
+
+          <div class="dossier-column">
+            <div class="paper-card reveal-item" id="education-card">
+              <div class="card-tag font-mono">EDUCATION</div>
+              <div id="education-list"></div>
+            </div>
+
+            <div class="paper-card reveal-item" id="achievements-card">
+              <div class="card-tag font-mono">MILESTONES &amp; CERTIFICATES</div>
+              <ul id="achievements-list" class="milestone-list"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT 02: TECHNICAL ARSENAL & LIVE LANGUAGE TELEMETRY -->
+    <section id="act-arsenal" class="act-band act-obsidian">
+      <div class="container">
+        <header class="section-head reveal-item">
+          <div class="section-index font-mono">ACT 02 // TECHNICAL ARSENAL</div>
+          <h2 class="section-title">Stack forged in code, <em>measured live</em>.</h2>
+        </header>
+
+        <!-- Solid Proportional Language Telemetry -->
+        <div class="language-telemetry reveal-item">
+          <div class="telemetry-head">
+            <span class="font-mono">LIVE CODEBASE LANGUAGE DISTRIBUTION</span>
+            <span id="total-code-bytes" class="font-mono">COMPUTING...</span>
+          </div>
+          <div id="language-bar" class="language-bar" role="img" aria-label="GitHub repository language breakdown"></div>
+          <div id="language-legend" class="language-legend"></div>
+        </div>
+
+        <!-- 4-Column Core Craft Matrix -->
+        <div id="skills-grid" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- ACT 03: FEATURED PRODUCTIONS & FULL GITHUB ARCHIVE -->
+    <section id="act-productions" class="act-band act-slate">
+      <div class="container">
+        <header class="section-head reveal-item">
+          <div class="section-index font-mono">ACT 03 // PRODUCTIONS</div>
+          <h2 class="section-title">Selected works &amp; <em>live repository reel</em>.</h2>
+          <p class="section-subtitle">
+            Every repository below syncs automatically from GitHub. Click any production to inspect its live README, recent commits, and file tree.
+          </p>
+        </header>
+
+        <!-- Spotlight Feature Cards -->
+        <div id="spotlight-grid" class="spotlight-grid"></div>
+
+        <!-- Complete Live GitHub Repository Explorer -->
+        <div class="archive-shell reveal-item">
+          <div class="archive-toolbar">
+            <div class="toolbar-title-group">
+              <h3 class="subhead-light">Complete GitHub Archive</h3>
+              <span id="repo-count-pill" class="count-tag font-mono">0 REPOS</span>
+            </div>
+
+            <div class="toolbar-controls">
+              <label class="search-wrap" for="repo-search-input">
+                <span class="sr-only">Search repositories</span>
+                <input
+                  id="repo-search-input"
+                  class="search-input font-mono"
+                  type="search"
+                  placeholder="Search repos, topics, stack..."
+                  autocomplete="off"
+                />
+              </label>
+
+              <label class="sort-wrap" for="repo-sort-select">
+                <span class="sr-only">Sort repositories</span>
+                <select id="repo-sort-select" class="sort-select font-mono">
+                  <option value="updated">SORT: RECENTLY PUSHED</option>
+                  <option value="stars">SORT: STARS</option>
+                  <option value="size">SORT: CODE SIZE</option>
+                  <option value="name">SORT: ALPHABETICAL</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <div id="repo-filter-bar" class="filter-bar" role="tablist" aria-label="Filter repositories by language"></div>
+
+          <div id="repos-grid" class="repos-grid" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT 04: LIVE TRANSMISSION LOG -->
+    <section id="act-transmission" class="act-band act-obsidian">
+      <div class="container">
+        <header class="section-head reveal-item">
+          <div class="section-index font-mono">ACT 04 // TRANSMISSION LOG</div>
+          <h2 class="section-title">Real-time GitHub <em>activity &amp; timeline</em>.</h2>
+        </header>
+
+        <div class="transmission-layout">
+          <div class="transmission-panel reveal-item">
+            <div class="panel-header font-mono">
+              <span>LIVE PUBLIC EVENTS FEED</span>
+              <span id="events-status">SYNCED</span>
+            </div>
+            <ul id="events-feed" class="events-feed"></ul>
+          </div>
+
+          <div class="transmission-panel reveal-item">
+            <div class="panel-header font-mono">
+              <span>REPOSITORY CHRONICLE</span>
+              <span>2025 → PRESENT</span>
+            </div>
+            <ul id="repo-timeline" class="timeline-feed"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT 05: END CREDITS & CONTACT -->
+    <section id="act-credits" class="act-band act-vermilion">
+      <div class="container credits-hero reveal-item">
+        <div class="credits-kicker font-mono">ACT 05 // END CREDITS &amp; CONTACT</div>
+        <h2 class="credits-title">Let’s build something <em>remarkable</em> together.</h2>
+        <p class="credits-lead">
+          Open to software engineering internships, Python &amp; data science collaborations, and ambitious web builds.
+        </p>
+
+        <div class="contact-matrix">
+          <a id="contact-email-link" href="mailto:sundaramtiwari9795@gmail.com" class="contact-tile">
+            <span class="tile-label font-mono">EMAIL DIRECT</span>
+            <span class="tile-value">sundaramtiwari9795@gmail.com</span>
+          </a>
+
+          <a
+            id="contact-github-link"
+            href="https://github.com/sundaramtiwari26"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-tile"
+          >
+            <span class="tile-label font-mono">GITHUB</span>
+            <span class="tile-value">github.com/sundaramtiwari26</span>
+          </a>
+
+          <a
+            id="contact-linkedin-link"
+            href="https://www.linkedin.com/in/sundaramtiwari2615"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-tile"
+          >
+            <span class="tile-label font-mono">LINKEDIN</span>
+            <span class="tile-value">in/sundaramtiwari2615</span>
+          </a>
+
+          <a
+            id="contact-twitter-link"
+            href="https://x.com/SundaramTi"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-tile"
+          >
+            <span class="tile-label font-mono">X / TWITTER</span>
+            <span class="tile-value">@SundaramTi</span>
+          </a>
+
+          <button id="copy-phone-btn" type="button" class="contact-tile contact-tile-btn">
+            <span class="tile-label font-mono">PHONE (CLICK TO COPY)</span>
+            <span id="contact-phone-text" class="tile-value">+91-8172876700</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner font-mono">
+      <div class="footer-left">
+        <span>© <span id="footer-year">2026</span> SUNDARAM TIWARI</span>
+        <span class="kicker-sep">·</span>
+        <span>SOLID COLOR CINEMA ENGINE</span>
+      </div>
+      <div class="footer-right">
+        <span id="sync-diagnostics">SOURCE: SNAPSHOT + LIVE API</span>
+        <span class="kicker-sep">·</span>
+        <button id="footer-sync-btn" class="inline-action font-mono" type="button">REFRESH GITHUB</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Live Repository Dossier Modal -->
+  <div id="repo-modal" class="dossier-modal" role="dialog" aria-modal="true" aria-labelledby="modal-repo-title" hidden>
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-sheet">
+      <header class="modal-header">
+        <div>
+          <div id="modal-repo-meta" class="modal-kicker font-mono">REPOSITORY DOSSIER</div>
+          <h2 id="modal-repo-title" class="modal-title">Repository</h2>
+        </div>
+        <button id="modal-close-btn" class="modal-close font-mono" type="button" aria-label="Close repository details">
+          CLOSE [ESC]
+        </button>
+      </header>
+
+      <div class="modal-body" id="modal-body">
+        <p id="modal-repo-desc" class="modal-desc"></p>
+        <div id="modal-stats-row" class="modal-stats font-mono"></div>
+
+        <div class="modal-actions">
+          <a id="modal-github-url" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            Open on GitHub
+          </a>
+          <a id="modal-homepage-url" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" hidden>
+            Open Live Demo
+          </a>
+        </div>
+
+        <div class="modal-grid">
+          <section class="modal-panel">
+            <h3 class="panel-label font-mono">ROOT FILES</h3>
+            <ul id="modal-files-list" class="modal-list font-mono"></ul>
+          </section>
+
+          <section class="modal-panel">
+            <h3 class="panel-label font-mono">RECENT COMMITS</h3>
+            <ul id="modal-commits-list" class="modal-list"></ul>
+          </section>
+        </div>
+
+        <section class="modal-readme-section">
+          <h3 class="panel-label font-mono">README.MD</h3>
+          <div id="modal-readme-body" class="modal-readme-body">Loading README from GitHub...</div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast font-mono" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="./js/cinema-engine.js"></script>
+</body>
+</html>
