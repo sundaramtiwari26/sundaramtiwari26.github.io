@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:10:58.141634+00:00",
+  "generated_at": "2026-12-25T04:09:13.436206+00:00",
   "user": {
     "login": "sundaramtiwari26",
     "id": 204660210,
@@ -28,7 +28,7 @@
     "hireable": null,
     "bio": "Exploring the universe of computer science ",
     "twitter_username": null,
-    "public_repos": 11,
+    "public_repos": 12,
     "public_gists": 0,
     "followers": 0,
     "following": 2,
@@ -36,6 +36,116 @@
     "updated_at": "2026-12-24T11:21:24Z"
   },
   "repos": [
+    {
+      "id": 1510854491,
+      "node_id": "R_kgDOWg3PWw",
+      "name": "student-management-system",
+      "full_name": "sundaramtiwari26/student-management-system",
+      "private": false,
+      "owner": {
+        "login": "sundaramtiwari26",
+        "id": 204660210,
+        "node_id": "U_kgDODDLd8g",
+        "avatar_url": "https://avatars.githubusercontent.com/u/204660210?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/sundaramtiwari26",
+        "html_url": "https://github.com/sundaramtiwari26",
+        "followers_url": "https://api.github.com/users/sundaramtiwari26/followers",
+        "following_url": "https://api.github.com/users/sundaramtiwari26/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sundaramtiwari26/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/sundaramtiwari26/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sundaramtiwari26/subscriptions",
+        "organizations_url": "https://api.github.com/users/sundaramtiwari26/orgs",
+        "repos_url": "https://api.github.com/users/sundaramtiwari26/repos",
+        "events_url": "https://api.github.com/users/sundaramtiwari26/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/sundaramtiwari26/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "html_url": "https://github.com/sundaramtiwari26/student-management-system",
+      "description": "College Minor Project: Student Management System built in pure Python (Streamlit) using GitHub Repository as JSON Database",
+      "fork": false,
+      "url": "https://api.github.com/repos/sundaramtiwari26/student-management-system",
+      "forks_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/forks",
+      "keys_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/keys{/key_id}",
+      "collaborators_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/teams",
+      "hooks_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/hooks",
+      "issue_events_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/events",
+      "assignees_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/tags",
+      "blobs_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/languages",
+      "stargazers_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/stargazers",
+      "contributors_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/contributors",
+      "subscribers_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/subscribers",
+      "subscription_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/subscription",
+      "commits_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/issues/comments{/number}",
+      "contents_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/contents/{+path}",
+      "compare_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/compare/{base}...{head}",
+      "merges_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/merges",
+      "archive_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/{archive_format}{/ref}",
+      "downloads_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/downloads",
+      "issues_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/milestones{/number}",
+      "notifications_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/notifications{?since,all,participating}",
+      "labels_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/labels{/name}",
+      "releases_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/releases{/id}",
+      "deployments_url": "https://api.github.com/repos/sundaramtiwari26/student-management-system/deployments",
+      "created_at": "2026-12-25T02:35:00Z",
+      "updated_at": "2026-12-25T02:41:25Z",
+      "pushed_at": "2026-12-25T03:07:12Z",
+      "git_url": "git://github.com/sundaramtiwari26/student-management-system.git",
+      "ssh_url": "git@github.com:sundaramtiwari26/student-management-system.git",
+      "clone_url": "https://github.com/sundaramtiwari26/student-management-system.git",
+      "svn_url": "https://github.com/sundaramtiwari26/student-management-system",
+      "homepage": null,
+      "size": 60,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "language": "Python",
+      "has_issues": true,
+      "has_projects": true,
+      "has_downloads": false,
+      "has_wiki": true,
+      "has_pages": true,
+      "has_discussions": false,
+      "forks_count": 0,
+      "mirror_url": null,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 0,
+      "license": null,
+      "allow_forking": true,
+      "is_template": false,
+      "web_commit_signoff_required": false,
+      "has_pull_requests": true,
+      "pull_request_creation_policy": "all",
+      "topics": [],
+      "visibility": "public",
+      "forks": 0,
+      "open_issues": 0,
+      "watchers": 0,
+      "default_branch": "main",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "push": false,
+        "triage": false,
+        "pull": false
+      }
+    },
     {
       "id": 1510263493,
       "node_id": "R_kgDOWgTKxQ",
@@ -105,13 +215,13 @@
       "deployments_url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai/deployments",
       "created_at": "2026-12-24T14:59:36Z",
       "updated_at": "2026-12-24T15:00:21Z",
-      "pushed_at": "2026-12-24T15:43:49Z",
+      "pushed_at": "2026-12-25T02:33:22Z",
       "git_url": "git://github.com/sundaramtiwari26/jarvis-ai.git",
       "ssh_url": "git@github.com:sundaramtiwari26/jarvis-ai.git",
       "clone_url": "https://github.com/sundaramtiwari26/jarvis-ai.git",
       "svn_url": "https://github.com/sundaramtiwari26/jarvis-ai",
       "homepage": null,
-      "size": 108,
+      "size": 115,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "Kotlin",
@@ -221,13 +331,13 @@
       "deployments_url": "https://api.github.com/repos/sundaramtiwari26/sundaramtiwari26.github.io/deployments",
       "created_at": "2026-12-24T11:39:30Z",
       "updated_at": "2026-12-24T11:40:15Z",
-      "pushed_at": "2026-12-24T11:40:37Z",
+      "pushed_at": "2026-12-24T18:10:59Z",
       "git_url": "git://github.com/sundaramtiwari26/sundaramtiwari26.github.io.git",
       "ssh_url": "git@github.com:sundaramtiwari26/sundaramtiwari26.github.io.git",
       "clone_url": "https://github.com/sundaramtiwari26/sundaramtiwari26.github.io.git",
       "svn_url": "https://github.com/sundaramtiwari26/sundaramtiwari26.github.io",
       "homepage": null,
-      "size": 38,
+      "size": 42,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "JavaScript",
@@ -1260,8 +1370,12 @@
     }
   ],
   "languages_by_repo": {
+    "student-management-system": {
+      "Python": 110231,
+      "HTML": 1786
+    },
     "jarvis-ai": {
-      "Kotlin": 180509
+      "Kotlin": 191735
     },
     "sundaramtiwari26.github.io": {
       "JavaScript": 38414,
@@ -1292,6 +1406,113 @@
     "CPP-LEARNING": {}
   },
   "dossiers_by_repo": {
+    "student-management-system": {
+      "files": [
+        {
+          "name": ".gitignore",
+          "type": "file",
+          "size": 208,
+          "html_url": "https://github.com/sundaramtiwari26/student-management-system/blob/main/.gitignore"
+        },
+        {
+          "name": ".nojekyll",
+          "type": "file",
+          "size": 0,
+          "html_url": "https://github.com/sundaramtiwari26/student-management-system/blob/main/.nojekyll"
+        },
+        {
+          "name": ".streamlit",
+          "type": "dir",
+          "size": 0,
+          "html_url": "https://github.com/sundaramtiwari26/student-management-system/tree/main/.streamlit"
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "size": 6039,
+          "html_url": "https://github.com/sundaramtiwari26/student-management-system/blob/main/README.md"
+        },
+        {
+          "name": "app.py",
+          "type": "file",
+          "size": 45456,
+          "html_url": "https://github.com/sundaramtiwari26/student-management-system/blob/main/app.py"
+        },
+        {
+          "name": "data",
+          "type": "dir",
+          "size": 0,
+          "html_url": "https://github.com/sundaramtiwari26/student-management-system/tree/main/data"
+        },
+        {
+          "name": "docs",
+          "type": "dir",
+          "size": 0,
+          "html_url": "https://github.com/sundaramtiwari26/student-management-system/tree/main/docs"
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "size": 1786,
+          "html_url": "https://github.com/sundaramtiwari26/student-management-system/blob/main/index.html"
+        },
+        {
+          "name": "requirements.txt",
+          "type": "file",
+          "size": 63,
+          "html_url": "https://github.com/sundaramtiwari26/student-management-system/blob/main/requirements.txt"
+        },
+        {
+          "name": "src",
+          "type": "dir",
+          "size": 0,
+          "html_url": "https://github.com/sundaramtiwari26/student-management-system/tree/main/src"
+        },
+        {
+          "name": "tests",
+          "type": "dir",
+          "size": 0,
+          "html_url": "https://github.com/sundaramtiwari26/student-management-system/tree/main/tests"
+        }
+      ],
+      "commits": [
+        {
+          "sha": "6118b31",
+          "message": "feat: add separate Student Portal and Admin Panel UIs with role auth",
+          "date": "2026-12-25T03:07:11Z",
+          "url": "https://github.com/sundaramtiwari26/student-management-system/commit/6118b31a47dc8eee8478ebe4ece009a54ba7604f"
+        },
+        {
+          "sha": "489b8b9",
+          "message": "fix(hosting): add .nojekyll so GitHub Pages serves src/__init__.py",
+          "date": "2026-12-25T02:55:38Z",
+          "url": "https://github.com/sundaramtiwari26/student-management-system/commit/489b8b9a7462c320ec3743d3617e3a73267d3214"
+        },
+        {
+          "sha": "e83c0dd",
+          "message": "feat(hosting): host pure-Python Streamlit app on GitHub Pages via Stlite",
+          "date": "2026-12-25T02:53:18Z",
+          "url": "https://github.com/sundaramtiwari26/student-management-system/commit/e83c0dd70812444d08af0f287727f76ac2519d66"
+        },
+        {
+          "sha": "bc484e6",
+          "message": "feat: build Student Management System in pure Python with GitHub JSON DB and Minor Project Report",
+          "date": "2026-12-25T02:41:20Z",
+          "url": "https://github.com/sundaramtiwari26/student-management-system/commit/bc484e6b4b0310634572e0c58969615ed955be10"
+        },
+        {
+          "sha": "df7b8a2",
+          "message": "Initial commit",
+          "date": "2026-12-25T02:35:02Z",
+          "url": "https://github.com/sundaramtiwari26/student-management-system/commit/df7b8a23ebe19f7c97ce5c5a6436562480fd18db"
+        }
+      ],
+      "readme": "# \ud83c\udf93 Student Management System (Pure Python + GitHub JSON Database)\n\nA complete **College Minor Project** built using **100% Python** (**Streamlit** + **Requests** + **Pandas**) with **GitHub Repository as a Cloud JSON Database** (GitHub REST v3 Contents API) and **hosted live directly on GitHub Pages** via Stlite WebAssembly.\n\n- **\ud83c\udf10 Live Web App (GitHub Pages):** https://sundaramtiwari26.github.io/student-management-system/\n- **\ud83c\udf93 Student Portal Demo Login:** Any seeded Roll No (e.g., `CS2024001`, `IT2024003`) + Passcode `1234`\n- **\ud83d\udee1\ufe0f Admin Panel Demo Login:** Username `admin` + Password `admin123`\n\n---\n\n## \u2728 Key Features (Role-Based Dual UI)\n\n- **Pure Python Stack:** Built exclusively in Python using Streamlit\u2014zero HTML, CSS, or JavaScript app code.\n- **GitHub as Database & Hosting:**\n  - **GitHub Pages Hosting (`index.html`):** Runs Python + Streamlit directly in the browser via `@stlite/browser`.\n  - **GitHub Cloud DB Mode:** Reads and commits JSON records (`data/students.json`, `data/courses.json`, `data/audit_log.json`) directly to GitHub via HTTPS REST API with Base64 encoding and SHA optimistic concurrency control.\n  - **Local JSON Fallback Mode:** Works out of the box offline or during college viva demos without requiring a token.\n\n### \ud83c\udf93 Student Portal (Read-Only Personal Academic Self-Service)\n1. **\ud83c\udfe0 My Academic Overview:** Personal CGPA (10.0), overall percentage & letter grade, attendance progress bar vs. 75% minimum exam rule, subject-wise marks bar chart, and strongest/focus subject highlights.\n2. **\ud83d\udcdd Subject Marks & Report Card:** Subject-by-subject marks, per-subject letter grade (`O`\u2013`F`), pass/distinction status, grading scale reference, and personal CSV report card download.\n3. **\ud83d\udcda My Semester Courses:** Filtered list of courses matching the student's own department and current semester plus total credit load.\n4. **\ud83e\udeaa My Profile & Standing:** Read-only personal details and anonymized department rank vs. department average CGPA (zero classmate PII exposed).\n\n### \ud83d\udee1\ufe0f Admin / Faculty Panel (Full Management Console)\n1. **\ud83d\udcca Dashboard & Analytics:** Institution-wide KPIs, department & GPA bar charts, grade distribution, and `< 75%` attendance shortage alerts.\n2. **\ud83d\udccb Student Directory:** Search by Roll No/Name/Email, filter by Department/Semester/Status, inspect any student's report card, and export CSV reports.\n3. **\u2795 Enroll Student:** Validated admission form (email/phone regex, semester 1\u20138, student passcode) with automatic Percentage, 10-point GPA, and Letter Grade calculation.\n4. **\u270f\ufe0f Update / Marks & Attendance:** Edit student profiles, update subject marks/attendance/passcode, or safely delete records with Roll No confirmation.\n5. **\ud83d\udcda Courses Catalog:** View and register department/semester courses in `data/courses.json`.\n6. **\ud83d\uddc4\ufe0f GitHub DB & Audit Log:** Test GitHub API connectivity, inspect live Git commit history for `data/`, view the CRUD audit trail, and inspect raw JSON tables.\n\n---\n\n## \ud83d\uddc2\ufe0f Project Structure\n\n```text\nstudent-management-system/\n\u251c\u2500\u2500 index.html                          # GitHub Pages Stlite entrypoint (runs app.py in browser)\n\u251c\u2500\u2500 .nojekyll                           # Ensures GitHub Pages serves src/__init__.py\n\u251c\u2500\u2500 app.py                              # Dual-role Streamlit web application (Student + Admin UIs)\n\u251c\u2500\u2500 requirements.txt                    # Python dependencies\n\u251c\u2500\u2500 .streamlit/\n\u2502   \u251c\u2500\u2500 config.toml                     # Clean academic UI theme\n\u2502   \u2514\u2500\u2500 secrets.toml.example            # Template for GitHub Cloud DB & Admin secrets\n\u251c\u2500\u2500 data/\n\u2502   \u251c\u2500\u2500 students.json                   # Student records JSON table (seeded)\n\u2502   \u251c\u2500\u2500 courses.json                    # Course catalog JSON table (seeded)\n\u2502   \u2514\u2500\u2500 audit_log.json                  # CRUD activity audit log\n\u251c\u2500\u2500 src/\n\u2502   \u251c\u2500\u2500 __init__.py\n\u2502   \u251c\u2500\u2500 models.py                       # Dataclasses, regex validation, GPA & subject grade engine\n\u2502   \u251c\u2500\u2500 github_db.py                    # Dual-mode GitHub Contents API + Local JSON DB\n\u2502   \u2514\u2500\u2500 student_service.py              # CRUD, role auth, student summary, search, KPIs, CSV\n\u251c\u2500\u2500 tests/\n\u2502   \u2514\u2500\u2500 test_student_system.py          # 11 automated pytest + Streamlit AppTest tests\n\u2514\u2500\u2500 docs/\n    \u251c\u2500\u2500 MINOR_PROJECT_REPORT.md         # Complete 16-section Minor Project Report\n    \u2514\u2500\u2500 CODE_REVIEW_AND_VIVA_GUIDE.md   # Paragraph & line-by-line review + Viva Q&A\n```\n\n---\n\n## \ud83d\ude80 Running Locally\n\n1. **Clone the repository:**\n   ```bash\n   git clone https://github.com/sundaramtiwari26/student-management-system.git\n   cd student-management-system\n   ```\n\n2. **Install Python dependencies:**\n   ```bash\n   pip install -r requirements.txt\n   ```\n\n3. **Run the Streamlit app (Local JSON DB mode by default):**\n   ```bash\n   streamlit run app.py\n   ```\n\n4. **(Optional) Enable Live GitHub Cloud DB Commits:**\n   Copy `.streamlit/secrets.toml.example` to `.streamlit/secrets.toml` and add a GitHub Personal Access Token (`contents: write` permission), or enter your token in the sidebar under **\u2699\ufe0f GitHub DB Connection**.\n\n---\n\n## \u2601\ufe0f Free Hosting from GitHub (Streamlit Community Cloud)\n\n1. Push this repository to GitHub (`sundaramtiwari26/student-management-system`).\n2. Visit [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.\n3. Click **New app** \u2192 select repository `sundaramtiwari26/student-management-system`, branch `main`, main file `app.py`.\n4. Under **Advanced settings \u2192 Secrets**, paste:\n   ```toml\n   GITHUB_REPO = \"sundaramtiwari26/student-management-system\"\n   GITHUB_BRANCH = \"main\"\n   GITHUB_TOKEN = \"your_github_personal_access_token\"\n   ```\n5. Click **Deploy** to publish your live web app URL directly from GitHub.\n\n---\n\n## \ud83e\uddea Running Automated Tests\n\n```bash\npython3 -m pytest -v\n```\n\nAll 9 unit, mocked GitHub API, and Streamlit `AppTest` UI integration tests pass out of the box.\n",
+      "languages": {
+        "Python": 110231,
+        "HTML": 1786
+      }
+    },
     "jarvis-ai": {
       "files": [
         {
@@ -1381,6 +1602,18 @@
       ],
       "commits": [
         {
+          "sha": "e47cf08",
+          "message": "ci: version release APK filenames by tag name",
+          "date": "2026-12-25T02:33:20Z",
+          "url": "https://github.com/sundaramtiwari26/jarvis-ai/commit/e47cf086874f29a1847d621c3bfea29168853e1f"
+        },
+        {
+          "sha": "d45dbec",
+          "message": "fix(voice): add EXTRA_CALLING_PACKAGE, partial fallback, locale retry, and System Voice dialog fallback",
+          "date": "2026-12-24T18:40:46Z",
+          "url": "https://github.com/sundaramtiwari26/jarvis-ai/commit/d45dbec038d33e7d74a3042934b50cf68a9cc8cd"
+        },
+        {
           "sha": "77a287e",
           "message": "Phase 2: SpeechRecognizer, TextToSpeech, EN/HI/Hinglish voice loop, and foreground wake-word service",
           "date": "2026-12-24T15:43:46Z",
@@ -1401,7 +1634,7 @@
       ],
       "readme": "# JARVIS AI \u2014 Personal Android Voice Assistant\n\n> **Your Personal AI Assistant** \u2014 Open-source, privacy-first, modular Kotlin + Jetpack Compose Android assistant inspired by JARVIS.\n\n## Project Status: Phase 2 Complete\n\nJARVIS AI is developed incrementally across 10 engineering phases. Every phase produces a real, compilable, testable Android application without fake placeholders.\n\n| Phase | Scope | Status |\n|---|---|---|\n| **Phase 1** | Multi-module architecture, futuristic HUD, Arc Reactor visualizer, Onboarding & Permission Wizard, DataStore preferences, Settings & Permission Dashboard | **Implemented** |\n| **Phase 2** | Android `SpeechRecognizer` & `TextToSpeech` voice loop (EN/HI/Hinglish), live RMS visualizer, TTS interruption, voice picker, foreground wake-word service | **Implemented** |\n| Phase 3 | Modular AI Brain (Gemini / OpenAI / Compatible APIs) & validated Action Registry | Planned |\n| Phase 4 | Contacts lookup & confirmation-gated calling | Planned |\n| Phase 5 | Google & YouTube search intents + browser integration | Planned |\n| Phase 6 | Installed app launcher & system settings actions | Planned |\n| Phase 7 | Reminders, notes, alarms & user-authorized file access | Planned |\n| Phase 8 | Personal Learning Mode & Creator/Experiment Mode | Planned |\n| Phase 9 | Room Database long-term memory + activity log + export/delete | Planned |\n| Phase 10 | Security audit, hardening & v1.0 GitHub release | Planned |\n\n## Architecture & Tech Stack\n\n- **Language:** Kotlin 2.0\n- **UI:** Jetpack Compose + Material 3 (Custom Arc Reactor `Canvas` visualizer, dark navy & cyan HUD)\n- **Architecture:** Clean Modular MVVM (`:app`, `:core:model`, `:core:designsystem`, `:core:data`)\n- **State & Persistence:** Kotlin Coroutines, `StateFlow`, Jetpack DataStore Preferences\n- **Target / Min SDK:** `compileSdk 35`, `targetSdk 35`, `minSdk 26`\n\nSee [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for module boundaries and future feature module plans.\n\n## Build & Installation Instructions\n\n### Prerequisites\n- Android Studio Ladybug / Meerkat (or CLI with JDK 17+ and Android SDK Platform 35)\n- Connected Android phone (API 26+) or Android Emulator\n\n### Build Debug APK\n```bash\n./gradlew assembleDebug\n```\nThe debug APK is generated at:\n`app/build/outputs/apk/debug/app-debug.apk`\n\n### Install on Connected Phone (via ADB)\n```bash\nadb install -r app/build/outputs/apk/debug/app-debug.apk\n```\n\n### Run Unit Tests\n```bash\n./gradlew testDebugUnitTest\n```\n\n### Signed Release APK\n1. Generate a release keystore locally (never commit `.jks` or `.keystore` files to Git).\n2. Configure `signingConfigs.release` in `app/build.gradle.kts` via untracked `keystore.properties` (already in `.gitignore`).\n3. Run:\n```bash\n./gradlew assembleRelease\n```\n\n## Permissions & Privacy\n\nJARVIS AI never silently requests permissions, never runs hidden background recording, and never hardcodes API keys.\nSee [docs/PERMISSIONS.md](docs/PERMISSIONS.md) for the complete permission audit table.\n\n## API Configuration (Upcoming Phase 3)\n\nNo API keys are required or embedded in Phase 1. Phase 3 will store user-configured API keys securely on-device using Android Keystore encryption, outside version control.\n\n## Troubleshooting\n\nSee [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md).\n\n## Screenshots\n\n_Phase 1 screenshots from emulator/device (Onboarding Wizard, Main JARVIS HUD, Permission Dashboard) will be added here._\n\n## License\n\nLicensed under the [MIT License](LICENSE).\n",
       "languages": {
-        "Kotlin": 180509
+        "Kotlin": 191735
       }
     },
     "sundaramtiwari26.github.io": {
@@ -1444,6 +1677,12 @@
         }
       ],
       "commits": [
+        {
+          "sha": "bf39e32",
+          "message": "chore: sync live GitHub snapshot [skip ci]",
+          "date": "2026-12-24T18:10:58Z",
+          "url": "https://github.com/sundaramtiwari26/sundaramtiwari26.github.io/commit/bf39e32bdd546839bac80e0b4d9b2aee264910a3"
+        },
         {
           "sha": "fe71085",
           "message": "chore: sync live GitHub snapshot [skip ci]",
@@ -1930,5 +2169,32 @@
       "languages": {}
     }
   },
-  "events": []
+  "events": [
+    {
+      "id": "31178646897",
+      "type": "PushEvent",
+      "actor": {
+        "id": 204660210,
+        "login": "sundaramtiwari26",
+        "display_login": "sundaramtiwari26",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/sundaramtiwari26",
+        "avatar_url": "https://avatars.githubusercontent.com/u/204660210?"
+      },
+      "repo": {
+        "id": 1510263493,
+        "name": "sundaramtiwari26/jarvis-ai",
+        "url": "https://api.github.com/repos/sundaramtiwari26/jarvis-ai"
+      },
+      "payload": {
+        "repository_id": 1510263493,
+        "push_id": 56466447996,
+        "ref": "refs/heads/main",
+        "head": "d45dbec038d33e7d74a3042934b50cf68a9cc8cd",
+        "before": "77a287e6f88ecb55c13f5b785d4c52915b64ae16"
+      },
+      "public": true,
+      "created_at": "2026-12-24T18:40:49Z"
+    }
+  ]
 }
