@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:07:02.742062+00:00",
+  "generated_at": "2026-12-26T12:15:33.375074+00:00",
   "user": {
     "login": "sundaramtiwari26",
     "id": 204660210,
@@ -331,13 +331,13 @@
       "deployments_url": "https://api.github.com/repos/sundaramtiwari26/sundaramtiwari26.github.io/deployments",
       "created_at": "2026-12-24T11:39:30Z",
       "updated_at": "2026-12-24T11:40:15Z",
-      "pushed_at": "2026-12-25T22:22:41Z",
+      "pushed_at": "2026-12-26T04:07:03Z",
       "git_url": "git://github.com/sundaramtiwari26/sundaramtiwari26.github.io.git",
       "ssh_url": "git@github.com:sundaramtiwari26/sundaramtiwari26.github.io.git",
       "clone_url": "https://github.com/sundaramtiwari26/sundaramtiwari26.github.io.git",
       "svn_url": "https://github.com/sundaramtiwari26/sundaramtiwari26.github.io",
       "homepage": null,
-      "size": 48,
+      "size": 49,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "JavaScript",
@@ -1678,6 +1678,12 @@
       ],
       "commits": [
         {
+          "sha": "bb75174",
+          "message": "chore: sync live GitHub snapshot [skip ci]",
+          "date": "2026-12-26T04:07:02Z",
+          "url": "https://github.com/sundaramtiwari26/sundaramtiwari26.github.io/commit/bb7517422ae8cf44f0c08798d96e97c4e43cf67a"
+        },
+        {
           "sha": "e814e45",
           "message": "chore: sync live GitHub snapshot [skip ci]",
           "date": "2026-12-25T22:22:40Z",
@@ -1700,12 +1706,6 @@
           "message": "chore: sync live GitHub snapshot [skip ci]",
           "date": "2026-12-24T18:10:58Z",
           "url": "https://github.com/sundaramtiwari26/sundaramtiwari26.github.io/commit/bf39e32bdd546839bac80e0b4d9b2aee264910a3"
-        },
-        {
-          "sha": "fe71085",
-          "message": "chore: sync live GitHub snapshot [skip ci]",
-          "date": "2026-12-24T11:40:36Z",
-          "url": "https://github.com/sundaramtiwari26/sundaramtiwari26.github.io/commit/fe710853544a084244c1e5c9f002692a4720c996"
         }
       ],
       "readme": "# Sundaram Tiwari \u2014 Cinematic Live-Sync Portfolio\n\nA **solid-color, GPU-composited, live-syncing developer portfolio** powered directly by the GitHub REST API and GitHub Pages.\n\n## Key Features\n\n- **Dual-Layer Live GitHub Sync (`js/github-live.js`)**:\n  - Instant `0ms` first render from `data/github-snapshot.json`.\n  - Automatic client-side live synchronization against `api.github.com` using **ETag conditional requests** (`304 Not Modified` preserves rate limits) + manual **SYNC LIVE** refresh + 5-minute background revalidation.\n  - Automated **GitHub Actions workflow** (`.github/workflows/sync-and-deploy.yml`) that refreshes `data/github-snapshot.json` every 6 hours and deploys to GitHub Pages.\n- **Solid-Color Swiss-Cinema Aesthetic (`css/styles.css`)**:\n  - Pure flat solid architectural colors (`#0C0C0E`, `#141417`, `#F3F1EC`, `#E63926`, `#D99B26`) \u2014 zero gradients, zero `backdrop-filter` blur, zero heavy shadow passes.\n- **GPU-Optimized 60FPS Engine (`js/cinema-engine.js`)**:\n  - Compositor-only animations (`transform: translate3d`, `scale3d`, `opacity`).\n  - `requestAnimationFrame`-gated passive scroll listener for the top cinema progress rail.\n  - `contain: layout style paint` on cards & `content-visibility: auto` on below-the-fold chapters.\n  - `IntersectionObserver` + `document.hidden` automatic animation pausing, plus a manual **GPU: 60FPS / REDUCED** toggle.\n- **Interactive Repository Dossier Modal**:\n  - Click any project or repository to inspect its live `README.md`, latest commits, and root file structure directly from GitHub.\n\n## How Auto-Updates Work\n\nWhenever you update anything on GitHub, this portfolio reflects it automatically:\n1. **Create or update a repository** \u2192 Appears in **Complete GitHub Archive**, **Language Telemetry**, and **Transmission Log**.\n2. **Add topic `featured` to any repo** \u2192 Automatically promotes it to the **Spotlight Productions** section.\n3. **Add a Homepage URL to a repo** \u2192 Adds an **Open Live Demo** button in the Repository Dossier.\n4. **Update your GitHub Bio, Avatar, or Location** \u2192 Updates the Hero frame live.\n5. **Create `sundaramtiwari26/sundaramtiwari26` Profile README** \u2192 Automatically renders inside **ACT 01: Director's Statement**.\n",
